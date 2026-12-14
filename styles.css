@@ -33,20 +33,26 @@ body {
 /* HEADER BAND */
 
 header {
-    background: var(--primary);
-    text-align: center;
-    padding: 2.5rem 0;
+    display: flex;
+    align-items: center;
+    min-height: 191px;
+    padding: 1.5rem 0;
+    background-color: var(--primary);
+    background-image: url("images/LinkedIn%20Banner%20v1.0.svg");
+    background-position: center;
+    background-size: cover;
 }
 
 header a {
     display: inline-block;
+    width: 36%;
+    max-width: 400px;
 }
 
 .logo {
     display: block;
     width: 100%;
-    max-width: 450px;
-    margin: 0 auto;
+    max-width: 400px;
 }
 
 /* HERO SECTION */
@@ -254,6 +260,11 @@ li:last-child {
 /* RESPONSIVE */
 
 @media (max-width: 768px) {
+
+    header a {
+        width: 70%;
+        max-width: 320px;
+    }
 
     .logo {
         max-width: 320px;

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1128"
+     height="191"
+     viewBox="0 0 1128 191">
+
+  <title>CutITSmart LinkedIn Banner</title>
+  <desc>
+    CutITSmart company banner featuring a blue-to-slate
+    gradient and flowing swoosh.
+  </desc>
+
+  <defs>
+    <!-- Brand colour gradient -->
+    <linearGradient id="background"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#174990"/>
+      <stop offset="55%" stop-color="#28588E"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+
+    <!-- Swoosh highlight gradient -->
+    <linearGradient id="swoosh"
+                    x1="0%" y1="100%"
+                    x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B6D0ED"
+            stop-opacity="0"/>
+      <stop offset="60%" stop-color="#B6D0ED"
+            stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF"
+            stop-opacity="0.08"/>
+    </linearGradient>
+
+    <clipPath id="bannerBounds">
+      <rect width="1128" height="191"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1128"
+        height="191"
+        fill="url(#background)"/>
+
+  <!-- Decorative swoosh -->
+  <g clip-path="url(#bannerBounds)">
+
+    <!-- Broad flowing shape -->
+    <path
+      d="M200 230
+         C520 180 750 -85 1160 10
+         L1160 191
+         Z"
+      fill="url(#swoosh)"/>
+
+    <!-- Primary highlight curve -->
+    <path
+      d="M270 220
+         C600 160 780 -65 1160 34"
+      fill="none"
+      stroke="#D9EAFA"
+      stroke-width="3"
+      stroke-opacity="0.5"/>
+
+    <!-- Soft secondary curve -->
+    <path
+      d="M450 230
+         C780 150 900 -25 1180 60"
+      fill="none"
+      stroke="#D1E4FA"
+      stroke-width="27"
+      stroke-opacity="0.12"/>
+
+  </g>
+
+</svg>
