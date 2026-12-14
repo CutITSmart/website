@@ -105,6 +105,10 @@ p {
     margin-bottom: 1rem;
 }
 
+main a:not(.button) {
+    color: var(--primary);
+}
+
 /* BUTTONS */
 
 .button {
@@ -249,7 +253,7 @@ ul {
 }
 
 li {
-    color: var(--text);
+    color: var(--secondary);
     margin-bottom: 0.05rem;
 }
 
