@@ -222,7 +222,7 @@ table {
 }
 
 td {
-    color: var(--text)
+    color: var(--text);
     vertical-align: top;
     padding: 0.25rem 1rem 0.75rem 0;
 }
